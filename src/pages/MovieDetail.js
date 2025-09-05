@@ -52,6 +52,11 @@ const MovieDetail = () => {
               <span className="text-gray-900 dark:text-white">{movie.vote_count} reviews</span>
           </div>
 
+           <p className="my-4 text-left">
+            <span className="mr-2 font-bold">IMDB Code:</span>
+            <a href={`https://www.imdb.com/title/${movie.imdb_id}`} target="_blank" rel="noreferrer">{movie.imdb_id}</a>
+          </p>
+
           <p className="my-4 text-left">
             <span className="mr-2 font-bold">Runtime:</span>
             <span>{movie.runtime} min.</span>
@@ -72,10 +77,7 @@ const MovieDetail = () => {
             <span>{movie.release_date}</span>
           </p>
 
-          <p className="my-4 text-left">
-            <span className="mr-2 font-bold">IMDB Code:</span>
-            <a href={`https://www.imdb.com/title/${movie.imdb_id}`} target="_blank" rel="noreferrer">{movie.imdb_id}</a>
-          </p>
+         
 
         </div>
       </section>
